@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light Theme Colors -->
+    <color name="light_primary">#27374D</color>
+    <color name="light_on_primary">#FFFFFF</color>
+    <color name="light_primary_container">#D4E3FF</color>
+    <color name="light_on_primary_container">#001C38</color>
+
+    <color name="light_secondary">#526D82</color>
+    <color name="light_on_secondary">#FFFFFF</color>
+    <color name="light_secondary_container">#D7E3F8</color>
+    <color name="light_on_secondary_container">#101C2B</color>
+
+    <color name="light_tertiary">#9DB2BF</color>
+    <color name="light_on_tertiary">#FFFFFF</color>
+    <color name="light_tertiary_container">#BFD1E5</color>
+    <color name="light_on_tertiary_container">#001E30</color>
+
+    <color name="light_surface">#FDFBFF</color>
+    <color name="light_on_surface">#1A1C1E</color>
+    <color name="light_surface_variant">#DDE6ED</color>
+    <color name="light_on_surface_variant">#43474E</color>
+
+    <color name="light_background">#FDFBFF</color>
+    <color name="light_on_background">#1A1C1E</color>
+
+    <color name="light_error">#BA1A1A</color>
+    <color name="light_on_error">#FFFFFF</color>
+
+    <color name="light_outline">#73777F</color>
+
+    <!-- Dark Theme Colors (Dark-first theme) -->
+    <color name="dark_primary">#9DB2BF</color>
+    <color name="dark_on_primary">#27374D</color>
+    <color name="dark_primary_container">#27374D</color>
+    <color name="dark_on_primary_container">#DDE6ED</color>
+
+    <color name="dark_secondary">#BBC7DB</color>
+    <color name="dark_on_secondary">#253140</color>
+    <color name="dark_secondary_container">#526D82</color>
+    <color name="dark_on_secondary_container">#D7E3F8</color>
+
+    <color name="dark_tertiary">#A4C9DD</color>
+    <color name="dark_on_tertiary">#053543</color>
+    <color name="dark_tertiary_container">#9DB2BF</color>
+    <color name="dark_on_tertiary_container">#C1E8FC</color>
+
+    <color name="dark_surface">#1A1C1E</color>
+    <color name="dark_on_surface">#E3E2E6</color>
+    <color name="dark_surface_variant">#27374D</color>
+    <color name="dark_on_surface_variant">#C3C6CF</color>
+
+    <color name="dark_background">#1A1C1E</color>
+    <color name="dark_on_background">#E3E2E6</color>
+
+    <color name="dark_error">#FFB4AB</color>
+    <color name="dark_on_error">#690005</color>
+
+    <color name="dark_outline">#8D9199</color>
+
+    <!-- Splash Screen -->
+    <color name="splash_background">#27374D</color>
+
+    <!-- FAB Favorite -->
+    <color name="fab_favorite_background">#E91E63</color>
+    <color name="fab_favorite_icon">#FFFFFF</color>
+
+    <!-- Category Icons -->
+    <color name="android_green">#3DDC84</color>
+</resources>

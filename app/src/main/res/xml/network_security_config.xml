@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network Security Configuration for DevTrack2
+
+    Security Features:
+    1. Blocks all cleartext (HTTP) traffic by default
+    2. Pins SSL certificates for api.github.com (API calls)
+    3. Allows HTTPS for image CDN without pinning (different cert chain)
+
+    Documentation: https://developer.android.com/training/articles/security-config
+-->
+<network-security-config>
+    <!-- Default configuration for all domains -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <!-- Trust only system CAs -->
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- Certificate pinning for GitHub API only -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">api.github.com</domain>
+
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+
+        <!-- Certificate pinning for API security -->
+        <pin-set expiration="2026-01-01">
+            <!-- GitHub's certificate pins (SHA-256) -->
+            <pin digest="SHA-256">1EkvzibgiE3k+xdsv+7UU5vhV8kdFCQiUiFdMX5Guuk=</pin>
+            <!-- Sectigo ECC Domain Validation Secure Server CA -->
+            <pin digest="SHA-256">6YBE8kK4d5J1qu1wEjyoKqzEIvyRY5HyM/NB2wKdcZo=</pin>
+            <!-- USERTrust ECC Certification Authority -->
+            <pin digest="SHA-256">ICGRfpgmOUXIWcQ/HXPLQTkFPEFPoDyjvH7ohhQpjzs=</pin>
+        </pin-set>
+    </domain-config>
+
+    <!-- Allow GitHub CDN for images (uses different certificate chain) -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">githubusercontent.com</domain>
+        <domain includeSubdomains="true">github.com</domain>
+
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+        <!-- No pinning for CDN - uses system CAs only -->
+    </domain-config>
+</network-security-config>

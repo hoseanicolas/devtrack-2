@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/favoriteListFragment"
+    tools:keep="@navigation/nav_favorite">
+
+    <fragment
+        android:id="@+id/favoriteListFragment"
+        android:name="com.sample.devtrack2.favorite.FavoriteFragment"
+        android:label="@string/favorite">
+
+        <action
+            android:id="@+id/action_favorite_to_detail"
+            app:destination="@id/favoriteDetailFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoriteDetailFragment"
+        android:name="com.sample.devtrack2.ui.detail.DetailFragment"
+        android:label="@string/detail">
+
+        <argument
+            android:name="username"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_detail_self"
+            app:destination="@id/favoriteDetailFragment" />
+
+    </fragment>
+
+</navigation>
